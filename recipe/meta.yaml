@@ -1,15 +1,15 @@
-{% set version = "2.9-14" %}
+{% set version = "2.9-15" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-mboost
-  version: "{{ version|replace('-', '_') }}"
+  version: {{ version|replace('-', '_') }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/mboost_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/mboost/mboost_{{ version }}.tar.gz
-  sha256: c3e53d1ec4347edf74344cc942d63b5cc8351b98b6e415455e3d47dc96ed4d8f
+  sha256: 0161040bafce4b42573943b15967af700e5aab524207ab155ce99639e39e1afa
 
 build:
   number: 0
